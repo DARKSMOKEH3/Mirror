@@ -1,0 +1,6 @@
+{
+  "name": "Linux Mirror Finder",
+  "description": "Professional Linux repository mirror benchmark tool with Gemini-powered optimization guides under filtered conditions, featuring elegant terminal animations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
